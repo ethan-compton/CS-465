@@ -15,12 +15,12 @@ const travel = async function (req, res, next) {
     .then((res) => res.json())
     .then((json) => {
         let message = null;
-        if (!(json instanceof Arrary)) {
+        if (!(json instanceof Array)) {
             message = "API lookup error";
             json = [];
         } else {
             if (!json.length) {
-                message - "No trips exist in our database!";
+                message = "No trips exist in our database!";
             }
         }
         res.render("travel", { title: "Travlr Getaways", trips: json, message });
