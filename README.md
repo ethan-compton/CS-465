@@ -1,3 +1,20 @@
-Architecture
+**Architecture**
 
 For the Travlr Getaways project, I worked with different types of frontend development, including Express HTML, JavaScript, and a single-page application (SPA). The Express side of the application was used to serve the customer-facing pages and relied on templates to display information from the application. JavaScript added functionality and helped the pages interact with data instead of being completely static. The administrative side used an SPA, which provided a more interactive experience because the application could update content without having to reload an entire page each time. Working with both approaches helped me understand the differences between a more traditional server-rendered website and a modern single-page application.
+
+The backend used a NoSQL MongoDB database because it worked well with the type of data being stored and used throughout the application. MongoDB stores information as flexible documents instead of using the rows and tables found in a traditional relational database. This worked well for the Travlr application because trip information could be stored in a format that was easy for the application to retrieve and work with. MongoDB also works well with JavaScript-based applications because its document structure is similar to JSON, which made it easier to move data between the database, backend, and frontend.
+
+**Functionality**
+
+JSON is different from JavaScript because JSON is a data format used to store and exchange information, while JavaScript is a programming language used to create the functionality of an application. Even though JSON looks similar to JavaScript objects, it is mainly used to represent data in a structured format. In the Travlr application, JSON helped connect the frontend and backend by providing a common format for sending trip information through the API. The backend could retrieve information from MongoDB and send it as JSON, allowing the frontend to receive that information and display it to the user.
+
+Throughout the project, I refactored parts of the application as new functionality was added. Instead of repeating the same code in multiple places, parts of the user interface and application logic could be separated into reusable components. This made the code easier to organize, maintain, and update. Reusable UI components were especially helpful in the SPA because the same structure could be used to display different trip information without recreating the interface each time. This also reduced duplicate code and made it easier to make changes without having to update several different files.
+
+**Testing**
+
+Testing the Travlr application involved making sure the different API endpoints worked correctly and that data could move between the frontend, backend, and database. Different HTTP methods were used depending on the action being performed, such as GET for retrieving trip data, POST for creating new data, and PUT for updating existing data. Each endpoint had to be tested to make sure it returned the expected response and handled the data correctly. Adding authentication made testing more complex because some operations required the user to be logged in and provide a valid token before accessing protected endpoints. This helped me better understand how API testing changes when security is added and why both authorized and unauthorized requests need to be tested.
+
+**Reflection**
+
+This course helped me understand how all of the different parts of a full-stack application work together. Building the Travlr application gave me experience working with the frontend, backend, API, and database as parts of one complete project instead of looking at each one separately. I also got a lot more experience troubleshooting problems and figuring out what was causing errors when something did not work correctly. Throughout the course, I worked with JavaScript, Express, MongoDB, APIs, authentication, and a single-page application. Having experience with these different technologies should be useful when I start looking for jobs in the field. I also feel more confident working through problems and finding solutions when I run into something I don't immediately understand.
+
